@@ -1,3 +1,5 @@
+## Washington Mumps Build
+
 This Nextstrain build follows the structure outlined in the [Pathogen Repo Guide](https://github.com/nextstrain/pathogen-repo-guide?utm_source=chatgpt.com). That resource provides a broader context for adapting pathogen builds; most Washington-specific customizations here are made by editing only a small set of files. This description highlights those files and their role in the Washington mumps build.
 
 The build consists of two primary workflows:
