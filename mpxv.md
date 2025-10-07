@@ -1,0 +1,6 @@
+- `wa_mpxv/`: Folder containing the workflow for building a Washington focused MPXV Clade IIb build.
+  - `.git/`: This folder is created when you initialize a Git repository and contains all the necessary files and data that Git uses to manage version control for the project.
+  - `README.md`: ReadMe file dedicated to this build. 
+  - `wa_auspice_config_hmpxv1.JSON`: This file provides settings and parameters that define how the data is visualized and interacted with in Auspice. It allows users to customize the layout, filters, colors, and other visualization aspects according to their needs.
+  - `wa_config_hmpxv1.YAML`: Configuration options that enhance the flexibility, usability, and robustness of the Snakemake workflow by optimizing resource use, facilitating troubleshooting, and ensuring reliability in task execution.
+  - `wa_description.md`: Discussion of the build and acknowledgements.   
